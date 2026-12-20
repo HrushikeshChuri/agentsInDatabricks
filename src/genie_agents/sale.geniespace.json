@@ -1,0 +1,21 @@
+{
+    "version": 2,
+    "data_sources": {
+      "tables": [
+        { "identifier": "workspace.default.sales" }
+      ]
+    },
+    "instructions": {
+      "text_instructions": [
+        {
+          "id": "01f0aaaa11112222333344445555aaaa",
+          "content": [
+            "total_amount is revenue (quantity * unit_price).\n",
+            "region is one of North, South, East, West.\n",
+            "Sales dates are in calendar year 2026.\n",
+            "When asked about 'sales' or 'revenue', use SUM(total_amount)."
+          ]
+        }
+      ]
+    }
+  }

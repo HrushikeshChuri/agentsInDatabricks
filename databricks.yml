@@ -1,0 +1,17 @@
+# This is a Declarative Automation Bundle definition for agentsInDatabricks.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+bundle:
+  name: agentsInDatabricks
+  uuid: d2e46c09-c730-4966-a27f-0b6d76353cd7
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-818e76cc-3dea.cloud.databricks.com
+
+

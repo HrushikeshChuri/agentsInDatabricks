@@ -1,0 +1,7 @@
+resources:
+  genie_spaces:
+    sales_analytics_agent:
+      title: Sales Analytics Agent
+      description: Answers natural-language questions about sales data.
+      warehouse_id: 66c01aebdd7e258f
+      file_path: ../src/genie_agents/sale.geniespace.json

@@ -1,0 +1,10 @@
+resources:
+  jobs:
+    create_sales_job:
+      name: run_sql_scripts
+      tasks:
+        - task_key: create_table
+          sql_task:
+            warehouse_id: 66c01aebdd7e258f
+            file:
+              path: ../src/sql_scrips/create_tables.sql
