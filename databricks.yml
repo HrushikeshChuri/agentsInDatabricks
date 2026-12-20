@@ -7,11 +7,19 @@ bundle:
 include:
   - resources/*.yml
 
+variables:
+  warehouse_id:
+    description: SQL warehouse used by jobs and Genie
+  catalog:
+    description: Unity Catalog catalog
+  schema:
+    description: Unity Catalog schema
+    
 targets:
   dev:
     mode: development
     default: true
     workspace:
-      host: https://dbc-818e76cc-3dea.cloud.databricks.com
+      profile: dev
 
 
